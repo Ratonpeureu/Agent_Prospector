@@ -327,4 +327,3 @@ Supprime ensuite le dossier d'installation. Pense à libérer ta licence auprès
 ## 📬 Contact
 
 - Bugs et demandes : [Issues](https://github.com/Ratonpeureu/Agent_Prospector/issues)
-- Éditeur : **Nagora SARL**, développé par Gora Mak Sow
